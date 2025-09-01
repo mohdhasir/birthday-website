@@ -34,7 +34,9 @@ const galleryImages = [
     "images/photo8.jpg",
     "images/photo9.jpg",
     "images/photo10.jpg",
-    "images/photo11.jpg"
+    "images/photo11.jpg",
+    "images/photo12.mp4"
 ];
 
 const musicFile = "music/romantic.mp3";
+
